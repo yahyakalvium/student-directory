@@ -3,10 +3,10 @@
 A React app showcasing a student directory with reusable components, nested skill lists, and conditional rendering, built with Vite.
 
 ## Live Demo
-- **Live Website:** [https://your-deployment-link.example](https://your-deployment-link.example)  <!-- replace after deployment -->
+- **Live Website:**
 
 ## GitHub
-- **Repository:** [https://github.com/yourusername/student-directory](https://github.com/yourusername/student-directory) <!-- replace with your repo link -->
+- **Repository:** ( https://github.com/yahyakalvium/student-directory.git)
 
 ## Components
 - **StudentCard.jsx** - Reusable component that accepts props:
